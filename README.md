@@ -1,6 +1,6 @@
 # Classificação de células sanguíneas com CNN
 
-Projeto de Caio Cordeiro Matos para Tópicos Avançados em Sistemas Inteligentes, UESB. Compara três redes convolucionais compactas para identificar hemácias parasitadas em pacientes ausentes do treinamento.
+Projeto para disciplina de Tópicos Avançados em Sistemas Inteligentes, UESB. Compara três redes convolucionais compactas para identificar hemácias infectadas pelo parasita da malária em pacientes ausentes do treinamento.
 
 ## Executar
 
